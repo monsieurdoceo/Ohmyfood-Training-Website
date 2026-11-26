@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -5,79 +6,155 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ohmyfood - Réservez votre menu</title>
+    <title>Ohmyfood - La palette du goût</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Shrikhand&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Shrikhand&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <link rel="stylesheet" href="css/diner.css">
 </head>
 
 <body>
+
     <!-- HEADER -->
     <header class="header">
-        <a href="index.html" class="header__return">
+        <a href="index.html" class="header__return" aria-label="Retour">
             <i class="fa-solid fa-arrow-left"></i>
         </a>
+
         <div class="header__logo">
-                <a href="index.html" aria-label="Ohmyfood - Accueil">
-                    <img src="images/logo/ohmyfood@2x.svg" alt="Ohmyfood">
-                </a>
-            </div>
+            <a href="index.html" aria-label="Ohmyfood - Accueil">
+                <img src="images/logo/ohmyfood@2x.svg" alt="Ohmyfood">
+            </a>
+        </div>
     </header>
 
     <main>
-        <!-- BACKGROUND -->
+
+        <!-- IMAGE DE COUVERTURE -->
         <section class="background">
             <img
                 src="images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg"
                 alt="Plat gastronomique"
-                class="background__image"
-            >
+                class="background__image">
         </section>
 
         <!-- MENU -->
         <section class="menus" id="menus">
             <div class="container">
+                <!-- TITRE DU MENU -->
+                <div class="menus__heading">
 
-                <h2 class="menus__title">
-                    La palette du goût
-                    <i class="fa fa-heart-o"></i>
-                </h2>
+                    <h1 class="menus__title">La palette du goût</h1>
+
+                    <!-- FAVORI -->
+                    <div class="menus__favorite">
+                        <input type="checkbox" id="favorite" class="favorite__input">
+                        <label for="favorite" class="favorite__label"
+                            aria-label="Ajouter aux favoris">
+                            <i class="fa-regular fa-heart"></i>
+                        </label>
+                    </div>
+                </div>
 
                 <div class="menu__list">
-                    <div class="menu_card">
-
-                        <h3 class="menu-card__title">ENTRÉES</h3>
+                    <!-- ENTRÉES -->
+                    <section class="menu-card">
+                        <h2 class="menu-card__title">ENTRÉES</h2>
 
                         <article class="menu-card__content">
-                            <h3 class="menu-card__name">Fricassée d'escargots</h3>
-                            <p class="menu-card__description">Au piment d'Espelette</p>
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Fricassée d'escargots</h3>
+                                <p class="menu-card__description">Au piment d'Espelette</p>
+                            </div>
                             <p class="menu-card__price">25€</p>
                         </article>
-                    </div>
-                    <article class="menu-card">
 
-                        <h3 class="menu-card__title">PLATS</h3>
+                        <article class="menu-card__content">
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Foie gras de canard mi-cuit</h3>
+                                <p class="menu-card__description">Et ses copeaux de truffe noire</p>
+                            </div>
+                            <p class="menu-card__price">35€</p>
+                        </article>
 
-                        <div class="menu-card__content">
-                            <h3 class="menu-card__name">Filet de bœuf aux herbes</h3>
-                            <p class="menu-card__description">Accompagné de sa ribambelle de légumes</p>
+                        <article class="menu-card__content">
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Œuf au plat</h3>
+                                <p class="menu-card__description">Assaisonné à la truffe sur lit de caviar</p>
+                            </div>
+                            <p class="menu-card__price">20€</p>
+                        </article>
+                    </section>
+
+                    <!-- PLATS -->
+                    <section class="menu-card">
+                        <h2 class="menu-card__title">PLATS</h2>
+
+                        <article class="menu-card__content">
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Filet de bœuf aux herbes</h3>
+                                <p class="menu-card__description">Accompagné de sa ribambelle de légumes</p>
+                            </div>
                             <p class="menu-card__price">40€</p>
-                        </div>
-                    </article>
-                    <article class="menu-card">
+                        </article>
 
-                        <h3 class="menu-card__title">DESSERTS</h3>
+                        <article class="menu-card__content">
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Parmentier de queue de bœuf</h3>
+                                <p class="menu-card__description">À la truffe noire sur sa purée de panais</p>
+                            </div>
+                            <p class="menu-card__price">35€</p>
+                        </article>
 
-                        <div class="menu-card__content">
-                            <h3 class="menu-card__name">Paris-Brest</h3>
-                            <p class="menu-card__description">Revisité</p>
+                        <article class="menu-card__content">
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Filet de turbot</h3>
+                                <p class="menu-card__description">Aux agrumes</p>
+                            </div>
+                            <p class="menu-card__price">44€</p>
+                        </article>
+                    </section>
+
+                    <!-- DESSERTS -->
+                    <section class="menu-card">
+                        <h2 class="menu-card__title">DESSERTS</h2>
+
+                        <article class="menu-card__content">
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Paris-Brest</h3>
+                                <p class="menu-card__description">Revisité</p>
+                            </div>
                             <p class="menu-card__price">18€</p>
-                        </div>
-                    </article>
+                        </article>
+
+                        <article class="menu-card__content">
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Macaron au chocolat d'exception</h3>
+                                <p class="menu-card__description">Et glace à la vanille de Madagascar</p>
+                            </div>
+                            <p class="menu-card__price">22€</p>
+                        </article>
+
+                        <article class="menu-card__content">
+                            <div class="menu-card__details">
+                                <h3 class="menu-card__name">Mousse au chocolat</h3>
+                                <p class="menu-card__description">Au piment d'Espelette et à la truffe noire</p>
+                            </div>
+                            <p class="menu-card__price">23€</p>
+                        </article>
+                    </section>
+                </div>
+
+                <!-- BOUTON DE COMMANDE -->
+                <div class="menus__order">
+                    <a href="#" class="menus__button">Commander</a>
                 </div>
             </div>
         </section>
@@ -115,7 +192,9 @@
                         <a href="#">Contact</a>
                     </li>
                 </ul>
+
             </nav>
+
         </div>
     </footer>
 </body>

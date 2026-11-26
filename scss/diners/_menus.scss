@@ -1,0 +1,97 @@
+@use "../variables" as *;
+
+// FAVORI
+.favorite {
+
+    &__input {
+        position: absolute;
+        opacity: 0;
+    }
+
+    &__label {
+        cursor: pointer;
+        font-size: 22px;
+        color: $black;
+    }
+
+    &__input:checked + &__label {
+        .fa-heart {
+            font-weight: 900;
+
+            background: linear-gradient(
+                175deg,
+                $secondary,
+                $primary
+            );
+
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+    }
+}
+
+// MENU
+.menus {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1400px;
+    margin: -30px auto 0;
+    padding: 30px 0;
+    background-color: $background;
+    border-radius: 30px 30px 0 0;
+
+    @media screen and (max-width: $tablet) {
+        width: 100%;
+    }
+
+    &__heading {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        margin-top: 35px;
+        margin-bottom: 35px;
+    }
+
+    &__title {
+        font-family: $font-logo;
+        font-size: 28px;
+        font-weight: 400;
+        color: $black;
+
+        margin: 0;
+        margin-right: 30px;
+    }
+
+    &__favorite {
+        display: flex;
+        align-items: center;
+    }
+
+    &__order {
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+    }
+
+    &__button {
+        border: none;
+        border-radius: 25px;
+        padding: 15px 45px;
+        background: linear-gradient(175deg, $secondary, $primary);
+        color: $white;
+        font-family: $font-primary;
+        font-size: 16px;
+        font-weight: 500;
+        box-shadow: $shadow;
+        cursor: pointer;
+        transition: box-shadow 0.3s, filter 0.3s;
+
+        &:hover {
+            filter: brightness(1.05);
+            box-shadow: 0 7px 15px rgba(0, 0, 0, 0.25);
+        }
+    }
+}
